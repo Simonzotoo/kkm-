@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /kk/
+
+Disallow: /kk/admin/
+Disallow: /kk/api/
+Disallow: /kk/includes/
+Disallow: /kk/database/
+Disallow: /kk/clear-session.php
+
+Sitemap: http://localhost/kk/sitemap.xml
